@@ -1,7 +1,7 @@
 import React from "react";
 
 
-// ----------------- QR code and logo sources -----------------
+// ---------------- QR code and logo sources -----------------
 const QR_SRC = (ticketId: string) => {
   return `https://i.postimg.cc/ncynZTbP/qr-code.webp/?size=200x200&data=${ticketId}`;
 };
